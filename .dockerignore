@@ -1,0 +1,46 @@
+# Version control
+.git/
+.gitignore
+.github/
+
+# Python & virtual environments
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+ENV/
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Node / JS (if any)
+node_modules/
+
+# Build & backups
+build/
+dist/
+*.egg-info/
+*.bundle
+*.bak
+
+# Environment & secrets
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+*.keystore
+
+# Logs & OS files
+logs/
+*.log
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Documentation & tests (not needed in runtime image)
+README.md
+LICENSE
+tests/
